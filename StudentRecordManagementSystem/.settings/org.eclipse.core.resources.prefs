@@ -1,0 +1,7 @@
+eclipse.preferences.version=1
+encoding//WebContent/Home.jsp=UTF-8
+encoding//WebContent/apply_job.jsp=UTF-8
+encoding//WebContent/employer_register.jsp=UTF-8
+encoding//WebContent/firstpage.jsp=UTF-8
+encoding//src/db/EmployerRegisterServlet.java=UTF-8
+encoding//src/db/JobseekerLoginServlet.java=UTF-8
